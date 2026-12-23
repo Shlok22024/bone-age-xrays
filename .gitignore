@@ -1,0 +1,16 @@
+# Research data and weights never go to GitHub
+data/
+checkpoints/
+*.zip
+*.png
+*.jpg
+*.npy
+*.pt
+*.pth
+# Our own charts are fine (no X-ray images in here)
+!results/*.png
+
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
